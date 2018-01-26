@@ -2,3 +2,12 @@
 
 We present and discuss recent publications from machine learning on a weekly basis.
 
+Colons can be used to align columns.
+
+| Date        |  Presenter          | Paper  |
+| ------------- |:-------------:| -----:|
+| 18.01.2018      | Alasdair Paren | [Unsupervised Monocular Depth Estimation with Left-Right Consistency](https://arxiv.org/abs/1609.03677) |
+| 25.01.2018      | Lewis Smith      |   [Wasserstein GAN](https://arxiv.org/abs/1701.07875) |
+| 01.02.2018  | Siddhant Gangapurwala      |    [Large-scale cost function learning for path planning using deep inverse reinforcement learning](http://journals.sagepub.com/doi/10.1177/0278364917722396) |
+
+
